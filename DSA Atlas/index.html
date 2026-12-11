@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#101311" />
+  <meta name="description" content="A practical, searchable guide to data structures and algorithms." />
+  <title>DSA Atlas — Learn by building</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#home" aria-label="DSA Atlas home"><span class="brand-mark">⌘</span><span>DSA<span class="brand-light"> Atlas</span></span></a>
+      <div class="workspace-label">YOUR WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-page="home"><span>◫</span> Overview</button>
+        <button class="nav-item" data-page="learn"><span>▤</span> Learning path</button>
+        <button class="nav-item" data-page="problems"><span>⌘</span> Problem bank <span class="nav-count" id="problem-count">00</span></button>
+        <button class="nav-item" data-page="playground"><span>⌁</span> Playground</button>
+        <button class="nav-item" data-page="bookmarks"><span>☆</span> Bookmarks</button>
+        <div class="workspace-label nav-divider">MANAGE</div>
+        <button class="nav-item" data-page="account"><span>◎</span> Sign in / account</button>
+        <button class="nav-item" data-page="settings"><span>⚙</span> Account settings</button>
+        <button class="nav-item" data-page="admin" id="admin-nav" hidden><span>▣</span> Admin studio <span class="nav-count">ADMIN</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="progress-card"><div class="progress-head"><span>YOUR PROGRESS</span><span id="progress-label">0%</span></div><div class="progress-track"><i id="progress-bar"></i></div><p id="progress-copy">A little practice goes a long way.</p></div>
+        <div class="user-chip"><div class="avatar">Y</div><div><strong>Your learning space</strong><small>Local profile</small></div><span class="dots">···</span></div>
+      </div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar">
+        <div class="breadcrumbs"><span>Workspace</span><b>/</b><strong id="crumb">Overview</strong></div>
+        <div class="top-actions"><button class="search-trigger" id="search-open"><span>⌕</span> Search topics, patterns, problems... <kbd>/</kbd></button><button class="icon-btn" id="theme-toggle" aria-label="Toggle theme">◐</button><div class="avatar top-avatar">Y</div></div>
+      </header>
+      <div class="browser-strip"><span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span><div class="address-bar"><span>⌂</span><span>learn.dsa-atlas.local</span><span class="secure">●</span></div><button class="browser-refresh" id="refresh-page" aria-label="Refresh view">↻</button></div>
+      <div id="view" class="view" tabindex="-1"></div>
+      <footer class="footer"><span>DSA Atlas <span id="year"></span></span><span>Learn the pattern. Understand the solution.</span><span>Saved on this device</span></footer>
+    </main>
+  </div>
+  <div class="modal-backdrop" id="search-modal" hidden><section class="search-modal" role="dialog" aria-modal="true" aria-label="Search DSA Atlas"><div class="modal-search"><span>⌕</span><input id="search-input" placeholder="Search algorithms, topics, problems..." autocomplete="off" /><kbd>ESC</kbd></div><div class="search-results" id="search-results"></div><div class="search-hint"><span>↑↓ to navigate</span><span>↵ to open</span><span>ESC to close</span></div></section></div>
+  <script src="app.js"></script>
+</body>
+</html>
